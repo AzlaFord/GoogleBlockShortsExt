@@ -1,8 +1,3 @@
-setTimeout(() => {
-  console.log("content script loaded", location.href)
-  yts = document.querySelectorAll('ytm-shorts-lockup-view-model-v2')
- 
-}, 2000)
 
 
 document.addEventListener("click", (e) => {
@@ -14,3 +9,7 @@ document.addEventListener("click", (e) => {
   e.stopImmediatePropagation();
 
 }, true);
+
+if (location.href.includes("/shorts")){
+  window.location.replace("https://www.youtube.com/")
+}
